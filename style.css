@@ -7,3 +7,37 @@ img{
 width: 200px;
 
 }
+.otsikko{
+    background-color: rgb(47, 193, 255);
+    color: black;
+    border-radius:20px;
+    text-align: center;
+
+}
+.ukk{
+     background: linear-gradient(135deg, #e83023, #5ee823);
+     border-radius: 20px;
+     text-align: center;
+
+
+}
+.linkki{
+   background: linear-gradient(135deg, #e823d8, #233de8);
+   border-radius: 20px;
+   text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
